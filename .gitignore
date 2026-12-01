@@ -1,0 +1,20 @@
+# Dépendances
+node_modules/
+
+# Données personnelles (liste de suivi, catégories)
+data/
+
+# Secrets éventuels
+.env
+.env.*
+*.pem
+*.key
+
+# Fichiers générés
+desktop/icon.icns
+*.log
+
+# Système / éditeurs
+.DS_Store
+.idea/
+.vscode/

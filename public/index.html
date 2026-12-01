@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Newsletter</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23111'/><path d='M8 21l5-6 4 4 7-9' stroke='white' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#accueil">newsletter</a>
+      <nav class="tabs">
+        <a href="#accueil" data-tab="accueil">Accueil</a>
+        <a href="#suivi" data-tab="suivi">Ce que je veux suivre</a>
+      </nav>
+      <div class="catmenu">
+        <button id="cat-btn" class="cat-btn" aria-haspopup="true" aria-expanded="false"><span id="cat-name">Bourse</span><svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg></button>
+        <div id="cat-pop" class="cat-pop" hidden></div>
+      </div>
+      <div class="live" id="live" title="Actualisation automatique toutes les minutes"><span class="dot"></span><span id="live-text">Connexion…</span></div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- ACCUEIL -->
+    <section id="view-accueil" class="view">
+      <div class="chips" id="chips"></div>
+
+      <div class="toolbar">
+        <input id="q" type="search" placeholder="Filtrer les articles…" autocomplete="off" />
+        <div class="seg" id="tone">
+          <button data-tone="all" class="on">Tout</button>
+          <button data-tone="pos">Positif</button>
+          <button data-tone="neg">Négatif</button>
+        </div>
+        <label class="switch"><input type="checkbox" id="market" /> <span id="market-label">Actus marché</span></label>
+      </div>
+
+      <p class="stats" id="stats"></p>
+      <div id="feed"></div>
+    </section>
+
+    <!-- SUIVI -->
+    <section id="view-suivi" class="view" hidden>
+      <h1 id="suivi-title">Ce que je veux suivre</h1>
+      <p class="muted" id="suivi-help"></p>
+
+      <div class="adder">
+        <input id="add" type="text" placeholder="Rechercher une action ou saisir un mot-clé…" autocomplete="off" />
+        <ul id="suggest" class="suggest" hidden></ul>
+      </div>
+
+      <h2 id="h-tickers">Actions</h2>
+      <ul class="list" id="list-tickers"></ul>
+      <h2>Mots-clés</h2>
+      <ul class="list" id="list-keywords"></ul>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
