@@ -1,0 +1,13 @@
+{
+  "name": "newsletter-desktop",
+  "private": true,
+  "description": "Outils de construction de l'app de bureau Newsletter (Electron)",
+  "devDependencies": {
+    "electron": "39.2.4",
+    "ffmpeg-static": "^5.2.0"
+  },
+  "scripts": {
+    "build": "./build-app.sh",
+    "demo": "electron record-demo.mjs"
+  }
+}
